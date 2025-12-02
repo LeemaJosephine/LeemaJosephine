@@ -1,9 +1,25 @@
 <h1 align="center">Hi 👋, I'm Leema Josephine S</h1>
 <h3 align="center">SDET | Automation Tester | Java & Python | Selenium | API | TestNG | PyTest</h3>
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge&logo=testng&logoColor=white)
+![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2D6AE3?style=for-the-badge&logo=playwright&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+
 ---
 
 ### 💫 About Me  
+
 - 👩‍💻 Automation Tester with experience in **Selenium Java**, currently learning **Selenium Python**  
 - 🔍 Skilled in **POM Frameworks, TestNG, PyTest, API Testing, SQL**, and **CI/CD**  
 - 🚀 Interested in building scalable automation frameworks & solving complex testing challenges  
@@ -48,14 +64,23 @@
 ### 📂 Featured Projects
 
 #### 💻 **Selenium Java + POM + TestNG – SauceDemo Project**
+![Selenium Java](https://img.shields.io/badge/Selenium-Java-43B02A?style=flat&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=flat)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat)
+
 🔗 https://github.com/LeemaJosephine/SauceDemoProject_POM_TestNG.git  
 A full POM-based automation framework using Java, Selenium, TestNG, Extent Reports & Maven.
 
 #### 🧪 **Selenium Python + PyTest – SauceDemo Application**
+![Selenium Python](https://img.shields.io/badge/Selenium-Python-3670A0?style=flat&logo=python&logoColor=yellow)
+![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat)
+
 🔗 https://github.com/LeemaJosephine/SauceDemoApplication_POM_Pytest  
 Python automation framework with POM, fixtures, test data, utilities & reports.
 
-#### 🛒 **Demo Web Shop – Playwright Framework + Python **
+#### 🛒 **Demo Web Shop – Playwright Framework + Python**
+![Playwright Python](https://img.shields.io/badge/Playwright-Python-2D6AE3?style=flat&logo=playwright)
+
 🔗 https://github.com/LeemaJosephine/PlaywrightPractice.git  
 Playwright Python practice project.
 
@@ -63,7 +88,7 @@ Playwright Python practice project.
 
 ### 📫 Connect With Me  
 <p>
-  <a href="[https://linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/leema-josephine/)">
+  <a href="(https://www.linkedin.com/in/leema-josephine/)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
   <a href="leemajosephine3@gmail.com">
